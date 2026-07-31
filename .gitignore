@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[oc]
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info/
+*.dist-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test / coverage artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Smoke-test generated artefacts (re-created with `just smoke-setup`)
+smoke-inputs/
+smoke-output/
+smoke-pw.txt
+.smoke-marker
+
+# Agent / OCR / review-tool output dropped at the repo root
+REVIEW*.md
+*.review.md
+code-review.md
+review-report.md
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Local secrets and credentials (keep `.env.example` tracked)
+.env
+.env.*
+!.env.example
+# SSH / GPG / TLS
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+id_rsa
+id_dsa
+id_ed25519
+id_ecdsa
+# Network / shell auth
+.netrc
+_netrc
+# Cloud / cluster credentials
+.aws/credentials
+.aws/config
+.azure/
+.gcp/application_default_credentials.json
+.kube/config
+kubeconfig*
+service-account*.json
+credentials.json
+
+# Runtime artefacts. Patterns are broad to catch debugger output and
+# local DBs; the project itself does not ship database fixtures, but
+# if that changes, add explicit negations for the tracked paths.
+*.log
+*.sqlite3
+*.db
+
+# Editor / OS
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
