@@ -36,9 +36,9 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/wese/pdf-decrypt"
-Issues = "https://github.com/wese/pdf-decrypt/issues"
-Changelog = "https://github.com/wese/pdf-decrypt/blob/main/CHANGELOG.md"
+Repository = "https://github.com/rwese/pdf-decrypt"
+Issues = "https://github.com/rwese/pdf-decrypt/issues"
+Changelog = "https://github.com/rwese/pdf-decrypt/blob/main/CHANGELOG.md"
 
 [project.scripts]
 pdf-decrypt = "pdf_decrypt.cli:main"

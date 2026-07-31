@@ -21,8 +21,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `just`-driven workflow: `sync`, `test`, `lint`, `format`, `ci`, `smoke-setup`, `smoke-run`, `smoke-run-in-place`, `clean`.
 - Coverage gate (`fail_under = 85`) and ruff lint/format on `src tests`.
 
-[Unreleased]: https://github.com/wese/pdf-decrypt/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/wese/pdf-decrypt/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rwese/pdf-decrypt/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/rwese/pdf-decrypt/releases/tag/v0.1.0
 
 <!--
 Release-link footnotes are added once the corresponding git tag exists.
